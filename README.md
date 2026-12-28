@@ -9,13 +9,13 @@ I make old PC games work well on modern PCs: launchers, fixes, HD and widescreen
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/skw-1337/terra-nova-plus"><img src="assets/terra-nova-plus.png" alt="Terra Nova in HD 1280x720 with Terra Nova Plus"></a><br>
+      <a href="https://github.com/skw-1337/terra-nova-plus"><img src="assets/tnplus-hd.png" alt="Terra Nova in HD 1280x720 with Terra Nova Plus"></a><br>
       <b><a href="https://github.com/skw-1337/terra-nova-plus">Terra Nova Plus</a></b><br>
       The original game, better: HD 16:9, mouse look, your own keys, bug fixes<br>
       <a href="https://github.com/skw-1337/terra-nova-plus/releases/latest"><b>Download</b></a> · <a href="https://github.com/skw-1337/terra-nova-plus/releases">try the 1.2.13 beta</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/skw-1337/terra-nova-uplink"><img src="assets/terra-nova-uplink.png" alt="The same game redrawn by Terra Nova Uplink"></a><br>
+      <a href="https://github.com/skw-1337/terra-nova-uplink"><img src="assets/uplink-cockpit.png" alt="The same game redrawn by Terra Nova Uplink"></a><br>
       <b><a href="https://github.com/skw-1337/terra-nova-uplink">Terra Nova Uplink</a></b><br>
       The game redrawn in modern 3D, alone or in co-op with a friend<br>
       <a href="https://github.com/skw-1337/terra-nova-uplink/releases/latest"><b>Download</b></a>
